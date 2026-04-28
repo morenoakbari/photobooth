@@ -69,7 +69,7 @@ export default function Page() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -20 }}
           >
-            <h1 className="text-3xl font-bold text-center mb-6">📸 Photobooth</h1>
+            <h1 className="text-3xl font-bold text-center mb-6">📸 Rhenz Photobooth</h1>
             <Camera
               onStart={() => setState('countdown')}
               onCapture={handleCapture}
